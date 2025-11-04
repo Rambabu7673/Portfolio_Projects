@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "role": "Frontend Developer  - Intern",
+    "organisation": "Google",
+    "startDate": "July, 2025",
+    "endDate": "Present",
+    "location": "Patna Bihar 80001",
+    "experiences": [
+      "Worked on Traning Center  Website ",
+      "Worked with the Intenext Team"
+    ],
+    "imageSrc": "company/google.png"
+  },
+  {
+    "id": 2,
+    "role": "Backend Developer - Intern ",
+    "organisation": "Mirosoft",
+    "startDate": "Aug, 2022",
+    "endDate": "Aug, 2026",
+    "location": "Patna Bihar 80001",
+    "experiences": [
+      "Worked on Pixabay Clone  Developed",
+      "Worked on Pixabay Clone Features Add"
+    ],
+    "imageSrc": "company/microsoft.png"
+  },
+  {
+    "id": 3,
+    "role": " Ui / Ux Designer Responsive - Intern",
+    "organisation": "Netflix",
+    "startDate": "Apr, 2021",
+    "endDate": "Jun, 2022",
+    "location": "Patna Bihar 80001",
+    "experiences": [
+      "Worked on Url Shortner Design",
+      "Helped to create UI for video player"
+    ],
+    "imageSrc": "company/netflix.png"
+  }
+]
